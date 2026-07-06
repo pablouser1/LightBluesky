@@ -1,10 +1,6 @@
 # LightBluesky
 > [!WARNING]
-> **This repository has moved to Codeberg!**
-> Development on GitHub has been discontinued, and this repository is now read-only.
-> 
-> New repository:
-> 🔗 **[codeberg.org/ferreiro/LightBluesky](https://codeberg.org/ferreiro/LightBluesky)**
+> **This repository is no longer mantained!**
 
 <p align="center">
   <img alt="LightBluesky profile screenshot" src=".github/screenshots/profile.png" height="400" />
